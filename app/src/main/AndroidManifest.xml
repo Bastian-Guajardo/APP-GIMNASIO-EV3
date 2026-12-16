@@ -59,6 +59,13 @@
             android:label="@string/titulo_ia"
             android:theme="@style/Theme.MiGYM" />
 
+        <!-- Pantalla 7: Nuevo ejercicio, el formulario que guarda en Firestore -->
+        <activity
+            android:name=".NuevoEjercicioActivity"
+            android:exported="false"
+            android:label="@string/titulo_nuevo_ejercicio"
+            android:theme="@style/Theme.MiGYM" />
+
     </application>
 
 </manifest>

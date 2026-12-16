@@ -54,6 +54,7 @@
     <string name="etiqueta_grupo_muscular">Grupo muscular</string>
     <string name="etiqueta_ejercicios_disponibles">Ejercicios disponibles</string>
     <string name="btn_mas">+</string>
+    <string name="btn_ir_nuevo_ejercicio">Nuevo ejercicio</string>
 
     <!-- Textos de la fila del RecyclerView (item_ejercicio.xml) -->
     <string name="btn_mas_serie">+1 Serie</string>
@@ -82,6 +83,19 @@
     <string name="etiqueta_respuesta_ia">Respuesta del Entrenador IA:</string>
     <string name="respuesta_ia_ejemplo">Aqui aparecera la respuesta del asistente despues de escribir tu consulta y tocar el boton.</string>
     <string name="btn_volver_de_ia">Regresar al Menú</string>
+
+    <!-- Pantalla 7: Nuevo Ejercicio (el formulario) -->
+    <string name="titulo_nuevo_ejercicio">Nuevo Ejercicio</string>
+    <string name="subtitulo_nuevo_ejercicio">Completa los datos para guardarlo en tu lista</string>
+    <string name="etiqueta_nombre_ejercicio">Nombre del ejercicio</string>
+    <string name="hint_nombre_ejercicio">Ej: Press de banca</string>
+    <string name="hint_grupo_ejercicio">Ej: Pecho</string>
+    <string name="etiqueta_descanso_ejercicio">Descanso entre series</string>
+    <string name="hint_descanso_ejercicio">Ej: 60 seg</string>
+    <string name="descanso_sugerido">60 seg</string>
+    <string name="btn_guardar_ejercicio">Guardar</string>
+    <string name="btn_guardando">Guardando...</string>
+    <string name="btn_volver_de_nuevo">Volver sin guardar</string>
 
     <!-- Mensajes que se muestran en pantalla -->
     <string name="msg_login_exitoso">Sesión iniciada correctamente</string>
