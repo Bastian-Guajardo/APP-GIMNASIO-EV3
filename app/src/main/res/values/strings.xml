@@ -1,0 +1,90 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- strings.xml: los textos de la app, cada uno con un nombre. Se usan con @string/nombre -->
+<resources>
+
+    <!-- Nombre de la app -->
+    <string name="app_name">MiGYM</string>
+
+    <!-- Textos que lee en voz alta el lector de pantalla -->
+    <string name="cd_logo_app">Logotipo de MiGYM</string>
+    <string name="cd_icono_rutina">Icono de ejercicio</string>
+    <string name="cd_icono_ia">Icono del asistente</string>
+
+    <!-- Pantalla 1: Login -->
+    <string name="titulo_login">Bienvenido a MiGYM</string>
+    <string name="subtitulo_login">Inicia sesión para continuar</string>
+    <string name="etiqueta_correo">Correo Electrónico</string>
+    <string name="hint_correo">usuario.gym@ejemplo.com</string>
+    <string name="etiqueta_password">Contraseña</string>
+    <string name="hint_password">Escribe tu contraseña</string>
+    <string name="btn_ingresar">Ingresar</string>
+    <string name="pregunta_sin_cuenta">¿No tienes una cuenta?</string>
+    <string name="btn_ir_registro">Regístrate aquí</string>
+
+    <!-- Pantalla 2: Registro -->
+    <string name="titulo_registro">Crear Cuenta</string>
+    <string name="subtitulo_registro">Completa tus datos para crear tu cuenta</string>
+    <string name="etiqueta_nombre">Nombre Completo</string>
+    <string name="hint_nombre">Ej: Alex Atleta</string>
+    <string name="etiqueta_confirm_password">Repetir Contraseña</string>
+    <string name="hint_confirm_password">Repite tu contraseña</string>
+    <string name="pregunta_nivel_entrenamiento">¿Cuál es tu nivel?</string>
+    <string name="rb_nivel_principiante">Principiante</string>
+    <string name="rb_nivel_intermedio">Intermedio</string>
+    <string name="rb_nivel_avanzado">Avanzado</string>
+    <string name="pregunta_enfoque">¿En qué quieres enfocarte? (puedes elegir varias)</string>
+    <string name="cb_fuerza">Fuerza</string>
+    <string name="cb_definicion">Definición</string>
+    <string name="cb_salud">Salud</string>
+    <string name="cb_terminos">Acepto los términos y condiciones</string>
+    <string name="btn_registrarse">Crear Mi Cuenta</string>
+    <string name="btn_volver_login">¿Ya tienes cuenta? Inicia sesión</string>
+
+    <!-- Pantalla 3: Mis Ejercicios (la lista) -->
+    <string name="titulo_lista_rutinas">Mis Ejercicios</string>
+    <string name="mensaje_lista_vacia">Todavía no has agregado ejercicios.\nToca "+ Agregar" para elegir algunos.</string>
+    <string name="btn_ver">Ver</string>
+    <string name="btn_nueva_rutina">+ Agregar</string>
+    <string name="btn_abrir_ia">Asistente IA</string>
+    <string name="btn_cerrar_sesion">Salir</string>
+
+    <!-- Pantalla 4: Agregar Ejercicio -->
+    <string name="titulo_agregar">Agregar Ejercicio</string>
+    <string name="subtitulo_agregar">Elige un grupo muscular y agrega los ejercicios que quieras</string>
+    <string name="etiqueta_grupo_muscular">Grupo muscular</string>
+    <string name="etiqueta_ejercicios_disponibles">Ejercicios disponibles</string>
+    <string name="btn_mas">+</string>
+
+    <!-- Textos de la fila del RecyclerView (item_ejercicio.xml) -->
+    <string name="btn_mas_serie">+1 Serie</string>
+    <string name="fila_grupo_series">%1$s • %2$d series</string>
+    <string name="btn_volver_mi_lista">Volver a mi lista</string>
+
+    <!-- Pantalla 5: Detalle del Ejercicio -->
+    <string name="titulo_detalle">Detalle del Ejercicio</string>
+    <string name="detalle_etiqueta_series">Series:</string>
+    <string name="detalle_etiqueta_descanso">Descanso:</string>
+
+    <!-- quantity evita que diga "1 series" cuando queda una sola -->
+    <plurals name="detalle_series_valor">
+        <item quantity="one">%1$d serie</item>
+        <item quantity="other">%1$d series</item>
+    </plurals>
+    <string name="btn_quitar_ejercicio">Quitar de mi lista</string>
+    <string name="btn_volver_lista">Volver a la Lista</string>
+
+    <!-- Pantalla 6: Asistente IA -->
+    <string name="titulo_ia">Entrenador Virtual con IA</string>
+    <string name="subtitulo_ia">Hazle una consulta sobre tu entrenamiento</string>
+    <string name="etiqueta_prompt_ia">¿Qué deseas consultar hoy?</string>
+    <string name="hint_prompt_ia">Ej: ¿Que puedo comer despues de entrenar?</string>
+    <string name="btn_preguntar_ia">Consultar con IA</string>
+    <string name="etiqueta_respuesta_ia">Respuesta del Entrenador IA:</string>
+    <string name="respuesta_ia_ejemplo">Aqui aparecera la respuesta del asistente despues de escribir tu consulta y tocar el boton.</string>
+    <string name="btn_volver_de_ia">Regresar al Menú</string>
+
+    <!-- Mensajes que se muestran en pantalla -->
+    <string name="msg_login_exitoso">Sesión iniciada correctamente</string>
+    <string name="msg_ia_procesando">Consultando al asistente...</string>
+
+</resources>

@@ -1,0 +1,122 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:fitsSystemWindows="true"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:background="@color/fondo_pantalla">
+
+    <!-- Este contenedor lleva el padding -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:orientation="vertical"
+        android:padding="20dp">
+
+        <!-- Titulo de la pantalla -->
+        <TextView
+            android:id="@+id/txtTituloAgregar"
+            style="@style/EstiloTituloPantalla"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="@string/titulo_agregar" />
+
+        <TextView
+            android:id="@+id/txtSubtituloAgregar"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="4dp"
+            android:layout_marginBottom="14dp"
+            android:text="@string/subtitulo_agregar"
+            android:textColor="@color/texto_secundario"
+            android:textSize="14sp" />
+
+        <!-- Spinner: lista desplegable para elegir el grupo muscular -->
+        <TextView
+            android:id="@+id/txtEtiquetaGrupo"
+            style="@style/EstiloEtiquetaCampo"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="4dp"
+            android:text="@string/etiqueta_grupo_muscular" />
+
+        <Spinner
+            android:id="@+id/spnGrupoMuscular"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="14dp"
+            android:entries="@array/grupos_musculares" />
+
+        <!-- Campo de busqueda -->
+        <TextView
+            android:id="@+id/txtEtiquetaBuscar"
+            style="@style/EstiloEtiquetaCampo"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="4dp"
+            android:text="Buscar Ejercicio" />
+
+        <com.google.android.material.textfield.TextInputLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="10dp"
+            app:boxCornerRadiusBottomEnd="10dp"
+            app:boxCornerRadiusBottomStart="10dp"
+            app:boxCornerRadiusTopEnd="10dp"
+            app:boxCornerRadiusTopStart="10dp">
+
+            <com.google.android.material.textfield.TextInputEditText
+                android:id="@+id/edtBuscarEjercicio"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:hint="Ej: Press de banca, Sentadilla..."
+                android:inputType="text"
+                android:textColor="@color/texto_primario"
+                android:textSize="14sp" />
+        </com.google.android.material.textfield.TextInputLayout>
+
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/btnBuscarEjercicio"
+            style="@style/EstiloBotonGym"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="14dp"
+            android:onClick="onBuscarClick"
+            android:text="Buscar" />
+
+        <TextView
+            android:id="@+id/txtEtiquetaDisponibles"
+            style="@style/EstiloEtiquetaCampo"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="8dp"
+            android:text="@string/etiqueta_ejercicios_disponibles" />
+
+        <!-- ScrollView: lista de ejercicios disponibles -->
+        <ScrollView
+            android:layout_width="match_parent"
+            android:layout_height="0dp"
+            android:layout_weight="1">
+
+            <LinearLayout
+                android:id="@+id/layoutEjercicios"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical" />
+        </ScrollView>
+
+        <!-- Boton para regresar a la lista -->
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/btnVolverDeAgregar"
+            style="@style/Widget.Material3.Button.OutlinedButton"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="12dp"
+            android:onClick="onVolverDeAgregarClick"
+            android:text="@string/btn_volver_mi_lista"
+            android:textColor="@color/texto_secundario" />
+
+    </LinearLayout>
+
+</LinearLayout>

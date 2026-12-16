@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "418453223032",
+    "project_id": "app-gimnasio-844a4",
+    "storage_bucket": "app-gimnasio-844a4.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:418453223032:android:f53a0738eec5c889f31f8d",
+        "android_client_info": {
+          "package_name": "com.example.migym"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBy4Ek52B1s5_ctOqEumQmSaVSko1EFikU"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

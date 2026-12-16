@@ -1,0 +1,25 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="24dp"
+    android:height="24dp"
+    android:viewportWidth="24"
+    android:viewportHeight="24">
+
+    <!-- Destello principal de IA (Grande - Color Primario) -->
+    <path
+        android:name="sparkle_principal"
+        android:fillColor="@color/primario"
+        android:pathData="M 10,3 Q 10,11 18,11 Q 10,11 10,19 Q 10,11 2,11 Q 10,11 10,3 Z" />
+
+    <!-- Destello secundario de IA (Superior derecho - Color Acento) -->
+    <path
+        android:name="sparkle_secundario"
+        android:fillColor="@color/color_acento"
+        android:pathData="M 18,1 Q 18,5 22,5 Q 18,5 18,9 Q 18,5 14,5 Q 18,5 18,1 Z" />
+
+    <!-- Destello pequeño de IA (Inferior derecho - Color Primario Claro) -->
+    <path
+        android:name="sparkle_terciario"
+        android:fillColor="@color/primario_claro"
+        android:pathData="M 18.5,14.5 Q 18.5,17 21,17 Q 18.5,17 18.5,19.5 Q 18.5,17 16,17 Q 18.5,17 18.5,14.5 Z" />
+
+</vector>
