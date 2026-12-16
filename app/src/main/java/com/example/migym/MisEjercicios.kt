@@ -14,12 +14,12 @@ object MisEjercicios {
 
     // Ejercicios con los que parte un usuario la primera vez que entra.
     private fun rutinaInicial() = mutableListOf(
-        Ejercicio("Press de Banca", "Pecho", 4, "90 seg"),
-        Ejercicio("Sentadillas con Barra", "Piernas", 4, "120 seg"),
-        Ejercicio("Dominadas", "Espalda", 3, "60 seg"),
-        Ejercicio("Press Militar", "Hombros", 3, "60 seg"),
-        Ejercicio("Curl de Biceps", "Brazos", 3, "45 seg"),
-        Ejercicio("Crunch Abdominal", "Abdomen", 4, "30 seg")
+        Ejercicio("", "Press de Banca", "Pecho", 4, "90 seg"),
+        Ejercicio("", "Sentadillas con Barra", "Piernas", 4, "120 seg"),
+        Ejercicio("", "Dominadas", "Espalda", 3, "60 seg"),
+        Ejercicio("", "Press Militar", "Hombros", 3, "60 seg"),
+        Ejercicio("", "Curl de Biceps", "Brazos", 3, "45 seg"),
+        Ejercicio("", "Crunch Abdominal", "Abdomen", 4, "30 seg")
     )
 
     // Devuelve la lista del usuario actual. getOrPut la crea la primera vez
@@ -31,7 +31,7 @@ object MisEjercicios {
         if (lista.any { it.nombre.equals(nombre, ignoreCase = true) }) {
             return false
         }
-        lista.add(Ejercicio(nombre, grupo, 3, "60 seg"))
+        lista.add(Ejercicio("", nombre, grupo, 3, "60 seg"))
         return true
     }
 
