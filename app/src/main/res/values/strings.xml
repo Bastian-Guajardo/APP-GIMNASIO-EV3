@@ -71,7 +71,8 @@
         <item quantity="one">%1$d serie</item>
         <item quantity="other">%1$d series</item>
     </plurals>
-    <string name="btn_quitar_ejercicio">Quitar de mi lista</string>
+    <string name="btn_quitar_ejercicio">Eliminar ejercicio</string>
+    <string name="btn_eliminando">Eliminando...</string>
     <string name="btn_volver_lista">Volver a la Lista</string>
 
     <!-- Pantalla 6: Asistente IA -->
