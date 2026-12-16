@@ -79,11 +79,25 @@
     <string name="titulo_ia">Entrenador Virtual con IA</string>
     <string name="subtitulo_ia">Hazle una consulta sobre tu entrenamiento</string>
     <string name="etiqueta_prompt_ia">¿Qué deseas consultar hoy?</string>
-    <string name="hint_prompt_ia">Ej: ¿Que puedo comer despues de entrenar?</string>
+    <string name="hint_prompt_ia">Ej: Quiero una rutina corta para hoy</string>
     <string name="btn_preguntar_ia">Consultar con IA</string>
     <string name="etiqueta_respuesta_ia">Respuesta del Entrenador IA:</string>
     <string name="respuesta_ia_ejemplo">Aqui aparecera la respuesta del asistente despues de escribir tu consulta y tocar el boton.</string>
     <string name="btn_volver_de_ia">Regresar al Menú</string>
+
+    <!-- Textos para Gemini. El modelo es un nombre tecnico y no se traduce -->
+    <string name="modelo_gemini" translatable="false">gemini-3.5-flash-lite</string>
+
+    <!-- %1$s es lo que escribe la persona y %2$s es la lista de sus ejercicios -->
+    <string name="instruccion_ia">Eres un entrenador de gimnasio. La persona te pide: %1$s\n\nEstos son sus ejercicios guardados, uno por línea:\n%2$s\nResponde usando solo los ejercicios de esta lista y nómbralos tal como aparecen. No inventes ni agregues otros ejercicios. Si la lista no alcanza para lo que pide, dilo y propón algo con los que hay. Responde en español, con lenguaje respetuoso, en forma breve y sin formato Markdown: no uses asteriscos ni almohadillas.</string>
+
+    <!-- Una linea por ejercicio: nombre, grupo, series y descanso -->
+    <string name="ia_linea_ejercicio">- %1$s, grupo %2$s, %3$d series hechas, descanso %4$s\n</string>
+
+    <string name="ia_leyendo">Leyendo tus ejercicios...</string>
+    <string name="ia_pensando">Pensando la respuesta...</string>
+    <string name="ia_sin_ejercicios">Todavía no tienes ejercicios guardados. Agrega algunos en tu lista y vuelve a consultar.</string>
+    <string name="ia_error">No se pudo completar la consulta. Revisa tu conexión a internet o inténtalo de nuevo en unos minutos.</string>
 
     <!-- Pantalla 7: Nuevo Ejercicio (el formulario) -->
     <string name="titulo_nuevo_ejercicio">Nuevo Ejercicio</string>
@@ -100,6 +114,5 @@
 
     <!-- Mensajes que se muestran en pantalla -->
     <string name="msg_login_exitoso">Sesión iniciada correctamente</string>
-    <string name="msg_ia_procesando">Consultando al asistente...</string>
 
 </resources>

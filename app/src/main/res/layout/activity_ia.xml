@@ -1,6 +1,7 @@
 <?xml version="1.0" encoding="utf-8"?>
 <ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
     xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
     android:fitsSystemWindows="true"
     android:layout_width="match_parent"
     android:layout_height="match_parent"
@@ -161,15 +162,15 @@
                         android:textColor="@color/primario" />
                 </LinearLayout>
 
-                <!-- Texto con la respuesta -->
+                <!-- Texto con la respuesta. tools:text solo se ve en el diseño, no en la app -->
                 <TextView
                     android:id="@+id/txtRespuestaIA"
                     android:layout_width="match_parent"
                     android:layout_height="wrap_content"
                     android:lineSpacingExtra="4dp"
-                    android:text="@string/respuesta_ia_ejemplo"
                     android:textColor="@color/texto_primario"
-                    android:textSize="14sp" />
+                    android:textSize="14sp"
+                    tools:text="@string/respuesta_ia_ejemplo" />
 
             </LinearLayout>
         </com.google.android.material.card.MaterialCardView>
