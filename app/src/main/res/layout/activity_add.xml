@@ -106,13 +106,23 @@
                 android:orientation="vertical" />
         </ScrollView>
 
+        <!-- Boton para abrir el formulario vacio -->
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/btnIrNuevoEjercicio"
+            style="@style/EstiloBotonGym"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="12dp"
+            android:onClick="onIrNuevoEjercicioClick"
+            android:text="@string/btn_ir_nuevo_ejercicio" />
+
         <!-- Boton para regresar a la lista -->
         <com.google.android.material.button.MaterialButton
             android:id="@+id/btnVolverDeAgregar"
             style="@style/Widget.Material3.Button.OutlinedButton"
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
-            android:layout_marginTop="12dp"
+            android:layout_marginTop="4dp"
             android:onClick="onVolverDeAgregarClick"
             android:text="@string/btn_volver_mi_lista"
             android:textColor="@color/texto_secundario" />

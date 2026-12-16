@@ -1,5 +1,6 @@
 package com.example.migym
 
+import android.content.Intent
 import android.os.Bundle
 import android.view.View
 import android.widget.AdapterView
@@ -17,6 +18,7 @@ class AddActivity : AppCompatActivity() {
     private lateinit var edtBuscarEjercicio: EditText
     private lateinit var btnBuscarEjercicio: Button
     private lateinit var layoutEjercicios: LinearLayout
+    private lateinit var btnIrNuevoEjercicio: Button
     private lateinit var btnVolverDeAgregar: Button
 
     private val arreglosPorGrupo = intArrayOf(
@@ -36,6 +38,7 @@ class AddActivity : AppCompatActivity() {
         edtBuscarEjercicio = findViewById(R.id.edtBuscarEjercicio)
         btnBuscarEjercicio = findViewById(R.id.btnBuscarEjercicio)
         layoutEjercicios = findViewById(R.id.layoutEjercicios)
+        btnIrNuevoEjercicio = findViewById(R.id.btnIrNuevoEjercicio)
         btnVolverDeAgregar = findViewById(R.id.btnVolverDeAgregar)
 
         spnGrupoMuscular.onItemSelectedListener = object : AdapterView.OnItemSelectedListener {
@@ -63,6 +66,12 @@ class AddActivity : AppCompatActivity() {
         Toast.makeText(this, "Grupo: $opcionSpinner | Buscado: $buscado", Toast.LENGTH_SHORT).show()
     }
 
+    // Funcion vinculada mediante android:onClick en el XML para abrir el formulario vacio
+    fun onIrNuevoEjercicioClick(view: View) {
+        val intent = Intent(this, NuevoEjercicioActivity::class.java)
+        startActivity(intent)
+    }
+
     // Funcion vinculada mediante android:onClick en el XML para volver a la Lista
     fun onVolverDeAgregarClick(view: View) {
         finish()
@@ -84,12 +93,14 @@ class AddActivity : AppCompatActivity() {
             txtInfo.text = grupoSeleccionado
             btnAgregar.text = getString(R.string.btn_mas)
 
+            // El "+" abre el formulario con los datos del catalogo ya puestos
             btnAgregar.setOnClickListener {
-                if (MisEjercicios.agregar(ejercicio, grupoSeleccionado)) {
-                    Toast.makeText(this, "Agregado: $ejercicio", Toast.LENGTH_SHORT).show()
-                } else {
-                    Toast.makeText(this, "Ese ejercicio ya está en tu lista", Toast.LENGTH_SHORT).show()
+                val intent = Intent(this, NuevoEjercicioActivity::class.java).apply {
+                    putExtra(NuevoEjercicioActivity.EXTRA_NOMBRE, ejercicio)
+                    putExtra(NuevoEjercicioActivity.EXTRA_GRUPO, grupoSeleccionado)
+                    putExtra(NuevoEjercicioActivity.EXTRA_DESCANSO, getString(R.string.descanso_sugerido))
                 }
+                startActivity(intent)
             }
 
             layoutEjercicios.addView(fila)
